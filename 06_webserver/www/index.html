@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Lab3 Web Server</title></head>
+<body>
+<h1>Lab3 Simple Web Server</h1>
+
+<h3>1. POST (서버 내장 처리)</h3>
+<form method="POST" action="/submit">
+  이름: <input name="name"> 메시지: <input name="msg">
+  <input type="submit" value="POST 전송">
+</form>
+
+<h3>2. CGI - GET</h3>
+<form method="GET" action="/cgi-bin/form.cgi">
+  이름: <input name="name"> 학번: <input name="id">
+  <input type="submit" value="CGI GET">
+</form>
+
+<h3>3. CGI - POST</h3>
+<form method="POST" action="/cgi-bin/form.cgi">
+  이름: <input name="name"> 메시지: <input name="msg">
+  <input type="submit" value="CGI POST">
+</form>
+</body>
+</html>
